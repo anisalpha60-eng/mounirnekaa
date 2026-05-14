@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Online - Order T-Shirt</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="validation.js"></script>
+  <style>
+    body {
+      background-image: url('bg.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+<body>
+  <h1>Order Product</h1>
+  <form id="orderForm_11" action="commande.php" method="POST" onsubmit="return Validation_order()">
+    <table id="table2" align="center">
+      <tr>
+        <td id="A1" rowspan="6" align="center" valign="middle"><img src="cloth_01.png" width="300" height="300" alt="T-Shirt"></td>
+        <td id="B1">Seller:</td>
+        <td id="C1"><input type="text" class="order-seller" name="seller" value="Zara Store" disabled size="30"></td>
+      </tr>
+      <tr>
+        <td id="B2">Price:</td>
+        <td id="C2"><input type="text" class="order-price" name="price" value="2500da" disabled size="30"></td>
+      </tr>
+      <tr>
+        <td id="B3">Reference:</td>
+        <td id="C3"><input type="text" class="order-ref" name="reference" value="CL-001" disabled size="30"></td>
+      </tr>
+      <tr>
+        <td id="B4">Color:</td>
+        <td id="C4">
+          <input type="checkbox" id="color_white_11" name="color" value="White"> <label for="color_white_11">White</label><br>
+          <input type="checkbox" id="color_black_11" name="color" value="Black"> <label for="color_black_11">Black</label><br>
+          <input type="checkbox" id="color_blue_11" name="color" value="Blue"> <label for="color_blue_11">Blue</label><br>
+          <input type="checkbox" id="color_red_11" name="color" value="Red"> <label for="color_red_11">Red</label><br>
+        </td>
+      </tr>
+      <tr>
+        <td id="B5">Quantity:</td>
+        <td id="C5">
+          <select class="order-quantity" name="quantity">
+            <option value="">Select Quantity</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td id="B6" colspan="2" align="center">
+          <button type="submit">Submit Order</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>

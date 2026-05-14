@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Online - Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="validation.js"></script>
+  <style>
+    body {
+      background-image: url('bg.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome</h1>
+  <table id="table3" align="center">
+    <tr>
+      <td id="T1" colspan="2" align="center"><img src="login_icon.png" alt="Login Icon" width="80" height="80"></td>
+    </tr>
+    <tr>
+      <td id="A1">Email:</td>
+      <td id="B1"><input type="email" id="login_email" name="email" size="30"></td>
+    </tr>
+    <tr>
+      <td id="A2">Password:</td>
+      <td id="B2"><input type="password" id="login_password" name="password" size="30"></td>
+    </tr>
+    <tr>
+      <td id="B3" colspan="2" align="center">
+        <button type="button" onclick="clearLogin()">Cancel</button>
+        <button type="button" onclick="return Validation_login()">Submit</button>
+      </td>
+    </tr>
+    <tr>
+      <td id="B4" colspan="2" align="center"><a href="inscription.html">Sign Up</a></td>
+    </tr>
+  </table>
+
+  <script>
+    function clearLogin() {
+      document.getElementById('login_email').value = '';
+      document.getElementById('login_password').value = '';
+    }
+  </script>
+</body>
+</html>
